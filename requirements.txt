@@ -1,0 +1,6 @@
+# Detector Package Requirements
+
+# ML and data processing
+# For running ML models
+# Utilities
+PyYAML==5.3.1               # For configuration file parsing         # For downloading models from S3
